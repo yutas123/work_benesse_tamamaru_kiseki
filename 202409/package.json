@@ -1,0 +1,55 @@
+{
+    "name": "tamamaru-kiseki",
+    "description": "A Phaser 3 project template that demonstrates Vue communication and uses Vite for bundling.",
+    "version": "1.4.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite --config vite/config.dev.mjs --mode development --host",
+        "dev:debug": "vite --config vite/config.dev.mjs --mode development --debug --host",
+        "staging": "vite-ssg build --config vite/config.prod.mjs --mode staging",
+        "staging:debug": "vite-ssg build --config vite/config.prod.mjs --mode staging --debug",
+        "build": "vite-ssg build --config vite/config.prod.mjs --mode production",
+        "build:debug": "vite-ssg build --config vite/config.prod.mjs --mode production --debug",
+        "preview": "vite preview --host",
+        "start": "pnpm staging && pnpm preview --host",
+        "start:debug": "pnpm staging:debug && pnpm preview --host",
+        "upload": "pnpm staging && node deploy.mjs",
+        "upload:debug": "pnpm staging:debug && node deploy.mjs --rdexname debug",
+        "lint": "eslint --ext .js,.vue src",
+        "lint:fix": "eslint --ext .ts,.vue src --fix",
+        "format": "prettier --write src",
+        "zip": "pnpm build && node zip.js",
+        "zip:debug": "pnpm build:debug && node zip.js --exname deubg"
+    },
+    "dependencies": {
+        "@vueuse/core": "^11.0.0",
+        "phaser": "^3.80.1",
+        "pinia": "^2.1.7",
+        "vue": "^3.4.21"
+    },
+    "devDependencies": {
+        "@rushstack/eslint-patch": "^1.8.0",
+        "@vitejs/plugin-vue": "^5.0.4",
+        "@vitejs/plugin-vue-jsx": "^3.1.0",
+        "@vue/eslint-config-prettier": "^9.0.0",
+        "basic-ftp": "^5.0.5",
+        "eslint": "^8.57.0",
+        "eslint-plugin-vue": "^9.23.0",
+        "jsonfile": "^6.1.0",
+        "jszip": "^3.10.1",
+        "kolorist": "^1.8.0",
+        "prettier": "^3.2.5",
+        "sass": "^1.75.0",
+        "sharp": "^0.33.3",
+        "svgo": "^3.2.0",
+        "terser": "^5.28.1",
+        "vite": "^5.2.8",
+        "vite-plugin-image-optimizer": "^1.1.7",
+        "vite-plugin-vue-devtools": "=7.1.2",
+        "vite-ssg": "^0.23.6"
+    },
+    "browserslist": [
+        "last 2 versions",
+        "Android >= 9"
+    ]
+}

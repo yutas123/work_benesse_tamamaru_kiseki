@@ -1,0 +1,329 @@
+{
+	"frames": [
+		{
+			"filename": "fairy_00411_07_0",
+			"frame": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_1",
+			"frame": {
+				"x": 980,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_2",
+			"frame": {
+				"x": 1960,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_3",
+			"frame": {
+				"x": 0,
+				"y": 613,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_4",
+			"frame": {
+				"x": 980,
+				"y": 613,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_5",
+			"frame": {
+				"x": 1960,
+				"y": 613,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_6",
+			"frame": {
+				"x": 0,
+				"y": 1226,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_7",
+			"frame": {
+				"x": 980,
+				"y": 1226,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_8",
+			"frame": {
+				"x": 1960,
+				"y": 1226,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_9",
+			"frame": {
+				"x": 0,
+				"y": 1839,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_10",
+			"frame": {
+				"x": 980,
+				"y": 1839,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_11",
+			"frame": {
+				"x": 1960,
+				"y": 1839,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_12",
+			"frame": {
+				"x": 2940,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_13",
+			"frame": {
+				"x": 2940,
+				"y": 613,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00411_07_14",
+			"frame": {
+				"x": 2940,
+				"y": 1226,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		}
+	],
+	"meta": {
+		"version": "1.0",
+		"image": "fairy_00411_07_atlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 3920,
+			"h": 2452
+		},
+		"scale": "1"
+	}
+}

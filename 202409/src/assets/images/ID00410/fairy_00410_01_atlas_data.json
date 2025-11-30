@@ -1,0 +1,119 @@
+{
+	"frames": [
+		{
+			"filename": "fairy_00410_01_0",
+			"frame": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00410_01_1",
+			"frame": {
+				"x": 0,
+				"y": 613,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00410_01_2",
+			"frame": {
+				"x": 980,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00410_01_3",
+			"frame": {
+				"x": 980,
+				"y": 613,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		},
+		{
+			"filename": "fairy_00410_01_4",
+			"frame": {
+				"x": 0,
+				"y": 1226,
+				"w": 980,
+				"h": 613
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 980,
+				"h": 613
+			},
+			"sourceSize": {
+				"w": 980,
+				"h": 613
+			}
+		}
+	],
+	"meta": {
+		"version": "1.0",
+		"image": "fairy_00410_01_atlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 1960,
+			"h": 1839
+		},
+		"scale": "1"
+	}
+}

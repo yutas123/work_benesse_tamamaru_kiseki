@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="keyword" content="たま丸とキセキの森">
+    <meta name="description" content="たま丸とキセキの森">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>たま丸とキセキの森</title>
+    <script>
+        const COOKIE_NAME = 'access-object';
+        let ID = 0;
+        /**
+         * cookieを設置
+         * @param {string} name cookie 名前
+         * @param {string} value cookie 值
+         * @param {number} days 有効期間
+         */
+        function setCookie(name, value, days) {
+            const date = new Date();
+            date.setTime(date.getTime() + days * 24 * 60 * 60 * 1000);
+            const expires = "expires=" + date.toUTCString();
+            document.cookie =
+                name + "=" + encodeURIComponent(value) + ";" + expires + ";path=/";
+        }
+        /**
+         * cookieを取得
+         * @param {string} name cookie 名前
+         * @return {string} cookie 值
+         */
+        function getCookie(name) {
+            const nameEQ = name + "=";
+            const ca = document.cookie.split(";");
+            for (let i = 0; i < ca.length; i++) {
+                let c = ca[i];
+                while (c.charAt(0) === " ") {
+                    c = c.substring(1, c.length);
+                }
+                if (c.indexOf(nameEQ) === 0) {
+                    return decodeURIComponent(c.substring(nameEQ.length, c.length));
+                }
+            }
+            return null;
+        }
+        async function loadJSON() {
+            try {
+                const response = await fetch('backup_data.json');
+
+                if (!response.ok) print({text: 'Network response was not ok', type: 'error'});
+                
+                const text = await response.text();
+                const jsonData = JSON.parse(text);
+
+                print({text: 'backupData: ' + JSON.stringify(jsonData)});
+
+                return jsonData;
+
+            } catch (error) {
+                print({text: 'Error loading JSON: ' + error, type: 'error'});
+            }
+        }
+
+        function print({
+            text,
+            type = 'info'
+        }){
+            console[type](text);
+            const ele = document.getElementById('root');
+            ele.innerText = text;
+        }
+        function deepMerge(target, source) {
+            for (const key in source) {
+                if (source[key] instanceof Object && key in target) {
+                    target[key] = deepMerge(target[key], source[key]);
+                } else if (!(key in target)) {
+                    target[key] = source[key];
+                }
+            }
+            return target;
+        }
+        function mergeCookies(data, id) {
+            let cookie = getCookie(COOKIE_NAME) || '{}';
+            // console.log('Cookie:', cookie);
+            const cookieData = JSON.parse(cookie);
+            
+            const dataItem = data.find((item) => item.id === parseInt(id, 10));
+            // console.log('Data item:', dataItem);
+            
+            if (!dataItem) {
+                print({ text: '有効なIDではありません', type: 'error' });
+                return;
+            }
+
+            const merged = deepMerge(dataItem.data, cookieData);
+            setCookie(COOKIE_NAME, JSON.stringify(merged), 365);
+            print({ text: '会員様：' + id + 'さん　のデータをバックアップから復元しました。' + '\n' + 'ホーム画面に戻っていただき、キセキの森をお楽しみください。' });
+            // console.log('Merged data:', merged);
+        }
+        function getID(){
+            const urlSearchParamsId = new URLSearchParams(window.location.search).get('id');
+            if(urlSearchParamsId) ID = urlSearchParamsId;
+            return ID;
+        }
+    </script>
+</head>
+<body>
+    <div id="root"></div>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const data = await loadJSON();
+            const id = getID();
+            if (!id) {
+                print({text: 'ID not set', type: 'error'});
+                return;
+            }else{
+                print({text: 'ID set: ' + id});
+            }
+            mergeCookies(data, id);
+        });
+    </script>
+</body>
+</html>
