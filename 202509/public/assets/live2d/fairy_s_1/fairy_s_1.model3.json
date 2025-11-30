@@ -1,0 +1,38 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "fairy_s_1.moc3",
+		"Textures": [
+			"fairy_s_1.2048/texture_00.png"
+		],
+		"DisplayInfo": "fairy_s_1.cdi3.json",
+		"Motions": {
+			"Def": [
+				{
+					"File": "def.motion3.json",
+					"FadeInTime": 0.001,
+					"FadeOutTime": 0.001
+				}
+			],
+			"Click": [
+				{
+					"File": "click.motion3.json",
+					"FadeInTime": 0.001,
+					"FadeOutTime": 0.001
+				}
+			]
+		}
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": []
+		},
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": []
+		}
+	]
+}

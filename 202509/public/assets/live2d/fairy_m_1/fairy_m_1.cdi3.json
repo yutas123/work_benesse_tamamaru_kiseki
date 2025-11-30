@@ -1,0 +1,69 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "Parameyes",
+			"GroupId": "",
+			"Name": "eyes"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "Paramarm",
+			"GroupId": "",
+			"Name": "arm"
+		},
+		{
+			"Id": "Paramleg",
+			"GroupId": "",
+			"Name": "legs"
+		},
+		{
+			"Id": "Paramflower",
+			"GroupId": "",
+			"Name": "flower"
+		},
+		{
+			"Id": "Paramflower2",
+			"GroupId": "",
+			"Name": "flower2"
+		},
+		{
+			"Id": "Paramleaves",
+			"GroupId": "",
+			"Name": "leaves"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_m_1",
+			"Name": "fairy_m_1"
+		},
+		{
+			"Id": "Part",
+			"Name": "花"
+		},
+		{
+			"Id": "Part2",
+			"Name": "目"
+		},
+		{
+			"Id": "Part3",
+			"Name": "口"
+		}
+	]
+}

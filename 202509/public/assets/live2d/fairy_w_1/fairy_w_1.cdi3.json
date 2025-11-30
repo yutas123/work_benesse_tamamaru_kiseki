@@ -1,0 +1,50 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eyes"
+		},
+		{
+			"Id": "Paramlegs",
+			"GroupId": "",
+			"Name": "legs"
+		},
+		{
+			"Id": "Paramflowers",
+			"GroupId": "",
+			"Name": "flowers"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_w_1",
+			"Name": "fairy_w_1"
+		},
+		{
+			"Id": "Part",
+			"Name": "目"
+		},
+		{
+			"Id": "Part2",
+			"Name": "口"
+		}
+	]
+}

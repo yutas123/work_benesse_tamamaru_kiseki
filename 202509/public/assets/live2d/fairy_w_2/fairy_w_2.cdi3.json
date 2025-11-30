@@ -1,0 +1,54 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Paramflower",
+			"GroupId": "",
+			"Name": "flower"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "hair"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eyes"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_w_2",
+			"Name": "fairy_w_2"
+		},
+		{
+			"Id": "Part",
+			"Name": "眉"
+		},
+		{
+			"Id": "Part2",
+			"Name": "目"
+		},
+		{
+			"Id": "Part3",
+			"Name": "口"
+		}
+	]
+}

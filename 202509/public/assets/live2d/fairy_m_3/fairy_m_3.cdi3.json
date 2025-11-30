@@ -1,0 +1,75 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Paramarm",
+			"GroupId": "",
+			"Name": "arm"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "leg"
+		},
+		{
+			"Id": "Paramhair",
+			"GroupId": "",
+			"Name": "hair"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eye"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_m_3",
+			"Name": "fairy_m_3"
+		},
+		{
+			"Id": "Part",
+			"Name": "頭"
+		},
+		{
+			"Id": "Part5",
+			"Name": "上半身"
+		},
+		{
+			"Id": "Part6",
+			"Name": "下半身"
+		},
+		{
+			"Id": "Part7",
+			"Name": "後ろ髪"
+		},
+		{
+			"Id": "Part2",
+			"Name": "眉毛"
+		},
+		{
+			"Id": "Part3",
+			"Name": "目"
+		},
+		{
+			"Id": "Part4",
+			"Name": "口"
+		}
+	]
+}

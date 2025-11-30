@@ -1,0 +1,7 @@
+{
+  "FTP_SERVER": "bc-tamamaru-kiseki-akamai.pj.pivot.jp",
+  "FTP_USER": "bc-tamamaru-kiseki-akamai",
+  "FTP_PASS": "3ajueATMO+Qx",
+  "remoteDirectory": "/kisekiforest/",
+  "localDirectory": "dist-cdn"
+}

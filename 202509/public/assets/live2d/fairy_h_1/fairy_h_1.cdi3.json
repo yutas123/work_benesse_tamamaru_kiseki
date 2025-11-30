@@ -1,0 +1,70 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "eyes"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "摇动 前发"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "摇动 后发"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "spine"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "breath"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "left-leg"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "rightleg"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "",
+			"Name": "hand"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "",
+			"Name": "body-Y"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_h_1",
+			"Name": "fairy_h_1"
+		},
+		{
+			"Id": "Part",
+			"Name": "目"
+		},
+		{
+			"Id": "Part2",
+			"Name": "口"
+		}
+	]
+}

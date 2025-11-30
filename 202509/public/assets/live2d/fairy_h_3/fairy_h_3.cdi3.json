@@ -1,0 +1,90 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "eye"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "kazari"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "hair"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "breath"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "leg"
+		},
+		{
+			"Id": "Paramjump",
+			"GroupId": "",
+			"Name": "jump"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "eyebrow"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "",
+			"Name": "arm"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "",
+			"Name": "cloth"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_h_3",
+			"Name": "fairy_h_3"
+		},
+		{
+			"Id": "Part",
+			"Name": "上半身"
+		},
+		{
+			"Id": "Part5",
+			"Name": "下半身"
+		},
+		{
+			"Id": "Part2",
+			"Name": "眉毛"
+		},
+		{
+			"Id": "Part3",
+			"Name": "目"
+		},
+		{
+			"Id": "Part4",
+			"Name": "口"
+		},
+		{
+			"Id": "ArtMesh12_Skinning",
+			"Name": "右腕(蒙皮)"
+		},
+		{
+			"Id": "ArtMesh14_Skinning",
+			"Name": "左腕(蒙皮)"
+		}
+	]
+}

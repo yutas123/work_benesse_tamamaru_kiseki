@@ -1,0 +1,75 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Paramarm",
+			"GroupId": "",
+			"Name": "arm"
+		},
+		{
+			"Id": "Paramhair",
+			"GroupId": "",
+			"Name": "hair"
+		},
+		{
+			"Id": "Paramcloth",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eye"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "leg"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_s_3",
+			"Name": "fairy_s_3"
+		},
+		{
+			"Id": "Part",
+			"Name": "頭"
+		},
+		{
+			"Id": "Part5",
+			"Name": "手足"
+		},
+		{
+			"Id": "Part2",
+			"Name": "眉毛"
+		},
+		{
+			"Id": "Part3",
+			"Name": "目"
+		},
+		{
+			"Id": "Part4",
+			"Name": "口"
+		},
+		{
+			"Id": "ArtMesh17_Skinning",
+			"Name": "左足(蒙皮)"
+		},
+		{
+			"Id": "ArtMesh18_Skinning",
+			"Name": "右足(蒙皮)"
+		}
+	]
+}

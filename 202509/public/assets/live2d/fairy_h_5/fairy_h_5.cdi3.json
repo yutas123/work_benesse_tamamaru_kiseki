@@ -1,0 +1,162 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param",
+			"GroupId": "ParamGroup",
+			"Name": "hair"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "ParamGroup",
+			"Name": "hair2"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "ParamGroup",
+			"Name": "eyebrown"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "ParamGroup",
+			"Name": "eyebrow2"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "ParamGroup",
+			"Name": "eye"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "ParamGroup",
+			"Name": "mouth1"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "",
+			"Name": "effect-back"
+		},
+		{
+			"Id": "Param9",
+			"GroupId": "",
+			"Name": "flower"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "",
+			"Name": "effect-front"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "",
+			"Name": "kazari"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Param_Angle_Rotation3",
+			"GroupId": "ParamGroup2",
+			"Name": "[0]arm"
+		},
+		{
+			"Id": "Param_Angle_Rotation4",
+			"GroupId": "ParamGroup2",
+			"Name": "[1]arm"
+		},
+		{
+			"Id": "Param_Angle_Rotation5",
+			"GroupId": "ParamGroup2",
+			"Name": "[2]arm"
+		},
+		{
+			"Id": "Param12",
+			"GroupId": "",
+			"Name": "rightleg"
+		},
+		{
+			"Id": "Param13",
+			"GroupId": "",
+			"Name": "leftleg"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "",
+			"Name": "legs"
+		},
+		{
+			"Id": "Param15",
+			"GroupId": "",
+			"Name": "effect"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroup",
+			"GroupId": "",
+			"Name": "Folder 1"
+		},
+		{
+			"Id": "ParamGroup2",
+			"GroupId": "",
+			"Name": "arm"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "Part",
+			"Name": "エフェクト1"
+		},
+		{
+			"Id": "fiary_h",
+			"Name": "fiary_h"
+		},
+		{
+			"Id": "Part9",
+			"Name": "エフェクト2"
+		},
+		{
+			"Id": "ArtMesh3_Skinning",
+			"Name": "左腕(蒙皮)"
+		},
+		{
+			"Id": "Part2",
+			"Name": "頭"
+		},
+		{
+			"Id": "Part7",
+			"Name": "胴体"
+		},
+		{
+			"Id": "Part8",
+			"Name": "下半身"
+		},
+		{
+			"Id": "Part3",
+			"Name": "前髪"
+		},
+		{
+			"Id": "Part5",
+			"Name": "目"
+		},
+		{
+			"Id": "Part6",
+			"Name": "口"
+		},
+		{
+			"Id": "ArtMesh17_Skinning",
+			"Name": "左足(蒙皮)"
+		},
+		{
+			"Id": "Part4",
+			"Name": "眉毛"
+		}
+	]
+}

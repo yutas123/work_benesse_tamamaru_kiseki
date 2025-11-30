@@ -1,0 +1,74 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "嘴　张开和闭合"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "身体旋转　X"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "摇动 前发"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "eye"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "eyebrow"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "foot"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "distance"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "face"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_h_2",
+			"Name": "fairy_h_2"
+		},
+		{
+			"Id": "Part",
+			"Name": "眉"
+		},
+		{
+			"Id": "Part2",
+			"Name": "目"
+		},
+		{
+			"Id": "Part3",
+			"Name": "口"
+		}
+	]
+}

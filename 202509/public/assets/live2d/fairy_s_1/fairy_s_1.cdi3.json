@@ -1,0 +1,50 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eyes"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "arm"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "cloth"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_s_1",
+			"Name": "fairy_s_1"
+		},
+		{
+			"Id": "Part",
+			"Name": "目"
+		},
+		{
+			"Id": "Part2",
+			"Name": "口"
+		}
+	]
+}

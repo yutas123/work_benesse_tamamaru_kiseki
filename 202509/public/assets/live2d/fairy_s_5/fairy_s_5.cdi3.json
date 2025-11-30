@@ -1,0 +1,112 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "hair"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "armleft"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "armright"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "",
+			"Name": "leg"
+		},
+		{
+			"Id": "Paramjump",
+			"GroupId": "",
+			"Name": "jump"
+		},
+		{
+			"Id": "Paramflower",
+			"GroupId": "",
+			"Name": "flower"
+		},
+		{
+			"Id": "Paramflower2",
+			"GroupId": "",
+			"Name": "flower2"
+		},
+		{
+			"Id": "Parameffect",
+			"GroupId": "",
+			"Name": "effect"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eye"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part",
+			"Name": "エフェクト"
+		},
+		{
+			"Id": "fairy_s",
+			"Name": "fairy_s"
+		},
+		{
+			"Id": "Part2",
+			"Name": "体"
+		},
+		{
+			"Id": "Part7",
+			"Name": "両腕鎌"
+		},
+		{
+			"Id": "Part8",
+			"Name": "下半身"
+		},
+		{
+			"Id": "Part3",
+			"Name": "前髪"
+		},
+		{
+			"Id": "Part4",
+			"Name": "眉毛"
+		},
+		{
+			"Id": "Part5",
+			"Name": "瞳"
+		},
+		{
+			"Id": "Part6",
+			"Name": "口"
+		},
+		{
+			"Id": "Part9",
+			"Name": "右足"
+		},
+		{
+			"Id": "Part10",
+			"Name": "左足"
+		}
+	]
+}

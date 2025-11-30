@@ -1,0 +1,78 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eye"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Paramjump",
+			"GroupId": "",
+			"Name": "jump"
+		},
+		{
+			"Id": "Parameffect",
+			"GroupId": "",
+			"Name": "effect"
+		},
+		{
+			"Id": "Paramflower",
+			"GroupId": "",
+			"Name": "flower"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "arm"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "hair"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "",
+			"Name": "leg"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "fairy_s_4",
+			"Name": "fairy_s_4"
+		},
+		{
+			"Id": "Part",
+			"Name": "眉毛"
+		},
+		{
+			"Id": "Part2",
+			"Name": "目"
+		},
+		{
+			"Id": "Part3",
+			"Name": "口"
+		},
+		{
+			"Id": "Part4",
+			"Name": "腕・足"
+		}
+	]
+}

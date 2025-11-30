@@ -1,0 +1,134 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "mouth"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "eyes"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "armright"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "",
+			"Name": "kazari"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "cloth"
+		},
+		{
+			"Id": "Paramkobushi",
+			"GroupId": "",
+			"Name": "kobusi"
+		},
+		{
+			"Id": "Parammahojin",
+			"GroupId": "",
+			"Name": "mahoujin"
+		},
+		{
+			"Id": "Paramsmoke",
+			"GroupId": "",
+			"Name": "smoke"
+		},
+		{
+			"Id": "Paramflower",
+			"GroupId": "",
+			"Name": "flower"
+		},
+		{
+			"Id": "Paramflower2",
+			"GroupId": "",
+			"Name": "flower2"
+		},
+		{
+			"Id": "Paramiwa",
+			"GroupId": "",
+			"Name": "iwa"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "hair"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "",
+			"Name": "leg"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part15",
+			"Name": "fairy_w_5修正.psd(未找到对应图层)"
+		},
+		{
+			"Id": "Part",
+			"Name": "エフェクト1"
+		},
+		{
+			"Id": "fairy_w",
+			"Name": "fairy_w"
+		},
+		{
+			"Id": "fairy_w2",
+			"Name": "fairy_w"
+		},
+		{
+			"Id": "ArtMesh7_Skinning",
+			"Name": "左腕(蒙皮)"
+		},
+		{
+			"Id": "Part2",
+			"Name": "コート"
+		},
+		{
+			"Id": "Part3",
+			"Name": "体"
+		},
+		{
+			"Id": "Part6",
+			"Name": "コート2"
+		},
+		{
+			"Id": "Part7",
+			"Name": "拳"
+		},
+		{
+			"Id": "Part9",
+			"Name": "コート"
+		},
+		{
+			"Id": "Part4",
+			"Name": "目"
+		},
+		{
+			"Id": "Part5",
+			"Name": "口"
+		},
+		{
+			"Id": "ArtMesh16_Skinning",
+			"Name": "右腕(蒙皮)"
+		},
+		{
+			"Id": "ArtMesh17_Skinning",
+			"Name": "右足(蒙皮)"
+		}
+	]
+}
